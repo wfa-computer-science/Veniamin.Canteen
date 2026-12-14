@@ -1,0 +1,11 @@
+item_id,name,category,diet,price,stock
+M01,Jacket potato and beans,main,V,260,12
+M02,Chicken curry and rice,main,,320,15
+M03,Veggie pasta bake,main,V,290,10
+M04,Fish finger wrap,main,,280,8
+S01,Fruit pot,snack,VG,90,20
+S02,Flapjack,snack,V,80,15
+S03,Crisps,snack,VG,60,30
+D01,Water,drink,VG,70,40
+D02,Orange juice,drink,VG,110,25
+D03,Hot chocolate,drink,V,120,3
